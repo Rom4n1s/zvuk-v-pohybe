@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f3ed">
+  <meta name="description" content="Vyber si tón zvončeka a spusti ho zatrasením iPhonu.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icon.svg">
+  <link rel="stylesheet" href="./style.css">
+  <title>Zvuk v pohybe</title>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Zvuk v pohybe – domov"><span class="brand-mark">✳</span> ZVUK V POHYBE</a>
+      <span class="live-indicator"><i></i> PRIPRAVENÉ</span>
+    </header>
+
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">TVOJ OSOBNÝ ZVONČEK</p>
+      <h1 id="page-title">Stačí<br><em>zatriasť.</em></h1>
+      <p class="intro-copy">Vyber si tón, ktorý ti sadne. Keď ním potom zatrasieš, telefón sa ozve.</p>
+    </section>
+
+    <section class="tone-section" aria-labelledby="tone-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 / VÝBER</p><h2 id="tone-heading">Tvoj tón</h2></div>
+        <span class="tone-count">10 TÓNOV</span>
+      </div>
+      <div class="tone-grid" id="tone-grid" role="radiogroup" aria-label="Vyber tón zvončeka"></div>
+      <p class="selected-note" id="selected-note" aria-live="polite"></p>
+    </section>
+
+    <section class="action-card" aria-labelledby="action-heading">
+      <div class="action-topline"><p class="eyebrow">02 / POHYB</p><span class="permission-dot" id="permission-dot"></span></div>
+      <h2 id="action-heading">Zapni zatrasenie</h2>
+      <p class="action-copy" id="action-copy">Najprv ťukni na tlačidlo. iPhone si môže vypýtať povolenie na prístup k pohybu.</p>
+      <button id="enable-button" class="primary-button" type="button"><span class="button-icon">↗</span><span id="button-label">Povoliť a zapnúť</span></button>
+      <div class="shake-hint"><span class="hint-icon">⌁</span><span>Potom telefónom jemne zatras<br><small>Funguje aj ťuknutie na tón vyššie.</small></span></div>
+    </section>
+
+    <footer><span>JEDEN TÓN. JEDEN POHYB.</span><span id="install-hint">Pridaj si aplikáciu na plochu iPhonu</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js" defer></script>
+</body>
+</html>

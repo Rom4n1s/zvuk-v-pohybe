@@ -1,0 +1,12 @@
+{
+  "name": "Zvuk v pohybe",
+  "short_name": "Zvuk",
+  "description": "Vyber si tón zvončeka a spusti ho zatrasením telefónu.",
+  "lang": "sk",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f3ed",
+  "theme_color": "#f5f3ed",
+  "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
